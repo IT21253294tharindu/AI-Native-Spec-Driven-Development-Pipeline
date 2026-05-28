@@ -1,0 +1,1 @@
+console.log('Mock generated code running...');

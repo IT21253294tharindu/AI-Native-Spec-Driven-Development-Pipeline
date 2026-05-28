@@ -1,0 +1,30 @@
+{
+  "pipelineId": "6a17d5bec2483bd055abcc4e",
+  "feature": "User Authentication Module",
+  "deployedAt": "2026-05-28T06:12:56.333Z",
+  "environment": "sandbox",
+  "files": [
+    {
+      "path": "index.js",
+      "size": 46,
+      "checksum": "1cd77a72"
+    },
+    {
+      "path": "package-lock.json",
+      "size": 132112,
+      "checksum": "48ba45ed"
+    },
+    {
+      "path": "package.json",
+      "size": 173,
+      "checksum": "6f0288f3"
+    },
+    {
+      "path": "__tests__/example.test.js",
+      "size": 48,
+      "checksum": "5ffeaf88"
+    }
+  ],
+  "totalFiles": 4,
+  "totalSize": 132379
+}

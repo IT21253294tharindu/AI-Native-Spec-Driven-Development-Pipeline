@@ -1,0 +1,39 @@
+{
+  "summary": "Mock implementation plan summary.",
+  "tasks": [
+    {
+      "id": "TASK-001",
+      "title": "Setup Project",
+      "description": "Initialize node project.",
+      "type": "setup",
+      "priority": "high",
+      "dependencies": [],
+      "estimatedComplexity": "simple",
+      "files": [
+        "package.json",
+        "index.js"
+      ]
+    }
+  ],
+  "technicalDesign": {
+    "architecture": "MVC",
+    "dataModels": "Users",
+    "apiEndpoints": "/api/test",
+    "components": "None"
+  },
+  "impactedModules": [
+    "src"
+  ],
+  "risks": [
+    {
+      "description": "API limits",
+      "mitigation": "Use mocks",
+      "severity": "low"
+    }
+  ],
+  "testStrategy": {
+    "unitTests": "Jest",
+    "integrationTests": "None",
+    "acceptanceTests": "Manual"
+  }
+}

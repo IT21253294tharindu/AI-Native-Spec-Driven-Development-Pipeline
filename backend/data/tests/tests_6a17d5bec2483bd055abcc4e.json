@@ -1,0 +1,26 @@
+{
+  "testFiles": [
+    {
+      "path": "__tests__/example.test.js",
+      "fullPath": "F:\\Assessment\\spec-pipeline\\backend\\sandbox\\__tests__\\example.test.js",
+      "type": "unit",
+      "description": "Mock test file",
+      "coversAcceptanceCriteria": [
+        "AC-1"
+      ]
+    }
+  ],
+  "coverageMapping": [
+    {
+      "criteriaId": "AC-1",
+      "criteria": "Mock criteria",
+      "testFiles": [
+        "__tests__/example.test.js"
+      ],
+      "testNames": [
+        "mock test"
+      ]
+    }
+  ],
+  "testSummary": "Mock test suite."
+}

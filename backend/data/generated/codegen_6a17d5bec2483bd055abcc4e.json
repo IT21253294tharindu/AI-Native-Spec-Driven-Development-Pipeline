@@ -1,0 +1,13 @@
+{
+  "files": [
+    {
+      "path": "index.js",
+      "fullPath": "F:\\Assessment\\spec-pipeline\\backend\\sandbox\\index.js",
+      "description": "Main entry point",
+      "size": 46
+    }
+  ],
+  "changeSummary": "Generated mock files.",
+  "entryPoint": "index.js",
+  "dependencies": []
+}

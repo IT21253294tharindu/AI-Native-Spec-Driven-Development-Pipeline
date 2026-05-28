@@ -1,0 +1,21 @@
+title: Shopping Cart Logic
+objective: Create a server-side shopping cart manager that handles adding items, calculating totals, and applying discounts.
+userStory: As a shopper, I want to add items to my cart, see my order total including taxes and discounts, and safely check out.
+businessRules:
+  - "The maximum quantity for any single item is 50."
+  - "Orders over $100 receive a 10% discount on the subtotal."
+  - "Taxes are calculated at a flat 8% after discounts are applied."
+acceptanceCriteria:
+  - "Cart correctly adds new items."
+  - "Cart prevents adding more than 50 of a single item."
+  - "Subtotal is properly calculated."
+  - "Discount of 10% is automatically applied when subtotal > $100."
+  - "Tax is calculated at 8% of the discounted total."
+  - "Functions should throw descriptive errors for invalid inputs."
+nonFunctionalRequirements:
+  - "Code should be written in clean Javascript."
+  - "Calculations should avoid floating-point errors (e.g., using integer cents instead of dollars)."
+outOfScope:
+  - "Payment processing via Stripe/PayPal."
+  - "Inventory reduction logic (database side)."
+  - "Shipping cost calculation."

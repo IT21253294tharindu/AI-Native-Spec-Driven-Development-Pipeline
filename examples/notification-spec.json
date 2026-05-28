@@ -1,0 +1,23 @@
+{
+  "title": "Email Notification Service",
+  "objective": "Build a module that formats and sends transactional emails based on templates.",
+  "userStory": "As a system admin, I want an automated way to send welcome emails and order receipts seamlessly.",
+  "businessRules": [
+    "Recipients must be validated as legitimate email addresses before attempting to send.",
+    "If the external email provider fails, the system must retry up to 3 times with exponential backoff."
+  ],
+  "acceptanceCriteria": [
+    "Email template parser correctly replaces variables (e.g., {{name}}).",
+    "Invalid emails throw a ValidationError.",
+    "Mocked email sending service respects the retry policy.",
+    "Returns a success status object upon final completion."
+  ],
+  "nonFunctionalRequirements": [
+    "No external network calls in unit tests (use mocks).",
+    "Must be thoroughly documented."
+  ],
+  "outOfScope": [
+    "Handling incoming email replies.",
+    "Building an HTML email editor UI."
+  ]
+}
